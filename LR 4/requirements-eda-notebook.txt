@@ -1,0 +1,13 @@
+# Проверенная среда для ноутбука по разведывательному анализу данных.
+# Создано и выполнено с Python 3.14.7.
+numpy==2.5.3
+pandas==3.0.6
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+statsmodels==0.15.0
+wquantiles==0.6
+jupyterlab==4.6.4
+ipykernel==7.3.0
+nbformat==5.11.1
+nbclient==0.11.0
